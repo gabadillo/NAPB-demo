@@ -73,12 +73,14 @@ body <- dashboardBody(
           h3("CHiDO"),
           p("This demo is powered by ", strong("CHiDO"),
             ", a no-code platform for the integration of multi-omic datasets and G", HTML("&times;"), "E interactions in genomic selection pipelines."),
-          p("Full app: ", tags$a(href = "https://jarquinlab.shinyapps.io/chido/",
-                                 "https://jarquinlab.shinyapps.io/chido/", target = "_blank")),
           p("González, F., García‐Abadillo, J., & Jarquín, D. (2025). Introducing CHiDO—A No Code Genomic Prediction software implementation", tags$br(), "for the characterization and integration of driven omics. ",
             em("The Plant Genome"), ", 18(1), e20519. ",
             tags$a(href = "https://acsess.onlinelibrary.wiley.com/doi/full/10.1002/tpg2.20519",
                    "10.1002/tpg2.20519", target = "_blank")),
+          p("You can access the full app at ", tags$a(href = "https://jarquinlab.shinyapps.io/chido/",
+                                 "https://jarquinlab.shinyapps.io/chido/", target = "_blank"), "."),
+          p("The code and data for this demo are openly available on ",
+            tags$a(href = "https://github.com/gabadillo/NAPB-demo", "GitHub", target = "_blank"), "."),
           tags$hr(),
 
           h3("This Example"),
@@ -198,7 +200,7 @@ server <- function(input, output, session) {
       p("You're here because you scanned my poster at the ",
         strong("NAPB 2026 Annual Meeting"), " — welcome!"),
       p("You are exploring a live demo of a new prediction feature in ",
-        strong("CHiDO"), ", a no-code platform for genomic selection pipelines."),
+        strong("CHiDO"), ", a no-code platform for multi-omics integration and G", HTML("&times;"), "E modeling for ", strong("genomic selection"), " pipelines."),
       tags$ul(
         tags$li("Tap ", strong("Explore"), " to play with the visualizations."),
         tags$li("Tap ", strong("Instructions"), " to learn about the data, models, and CV schemes.")
