@@ -51,10 +51,11 @@ cv1_pred_plot <- function(aux_out, p, top = TRUE){
                  inherit.aes = FALSE,
                  color = "darkgray", size = 0.5, linetype = 'dashed')+
     scale_alpha_manual(values = c(0.15, 1))+
-    scale_color_manual(name = "Set",
+    scale_color_manual(name = "Prediction class",
                        values = c("TRN" = "#0021A5", "PRD (CV2)" = "#FA4616", "PRD (CV1)" = "#27AE60", "other" = "gray80"),
                        breaks = c("TRN", "PRD (CV2)", "PRD (CV1)"))+
     guides(alpha = 'none')+
+    labs(y = 'Predicted value')+
     coord_flip()+
     theme_light()+
     theme(axis.text = element_text(size = 10),
@@ -207,7 +208,7 @@ cv0_radial_plot <- function(aux_out, k, target_env, top = TRUE, cv0_only = FALSE
     geom_text(data = sector_labels,
               aes(x = x, y = y, label = env, hjust = hjust, vjust = vjust),
               size = 3.5, fontface = "bold") +
-    scale_color_manual(name = "Set", values = color_vals,
+    scale_color_manual(name = "Prediction class", values = color_vals,
                        breaks = c("TRN", "PRD (CV0)", "PRD (CV00)")) +
     coord_equal(xlim = c(-1.1, 1.1), ylim = c(-1.1, 1.1)) +
     theme_void() +
