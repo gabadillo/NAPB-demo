@@ -119,7 +119,8 @@ body <- dashboardBody(
           ),
           tags$hr(),
 
-          h3("Cross-Validation Schemes"),
+          h3("Prediction classes"),
+          helpText("Although we are not performing cross-validation here, we can label each prediction by the relationship with the training set (new/seen genotype or new/seen environment)."),
           uiOutput("cv_scheme_ui"),
           tags$hr(),
 
